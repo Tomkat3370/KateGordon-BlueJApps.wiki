@@ -4,4 +4,5 @@ I have always loved working with computers and dreamed of a job in IT, life took
 ## CO452 Lesson: Friday 10:30 Derek
 ## Course Work Assessment Part A
 [app01-lab-classes](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app01-lab-classes)
+[app02-ticket-machine](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app02-ticketmachine)
 ## Course Work Assessment Part B
