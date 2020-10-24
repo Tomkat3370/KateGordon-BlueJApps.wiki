@@ -6,3 +6,5 @@
    all goods machines determine the value of a coin when inserted.
 3. There is no user interface and the program can only be used in BlueJ.
 4. There is no connection between the Ticket and Coin/CoinValue.
+5. Ideally the TicketMachine should call on the Ticket class to create the tickets rather than having to repeat coding to get the tickets straight from 
+   the TicketMachine.
