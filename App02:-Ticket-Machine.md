@@ -8,3 +8,4 @@
 4. There is no connection between the Ticket and Coin/CoinValue.
 5. Ideally the TicketMachine should call on the Ticket class to create the tickets rather than having to repeat coding to get the tickets straight from 
    the TicketMachine.
+6. The TicketMachine is not capable of allowing multiple tickets to be purchased at the same time.
