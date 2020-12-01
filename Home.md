@@ -5,6 +5,9 @@ I have always loved working with computers and dreamed of a job in IT, life took
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app01-lab-classes)   
 2. [App02: Ticket Machine](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app02-ticketmachine)   
-3. [App03: Student Grades]()   
-4. [App04: Stock Management]()
+3. [App03: Student Grades](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app03-studentGrades)   
+4. [App04: Stock Management](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app04-products)
 ## Course Work Assessment Part B
+5. [App05: Stock App](https://github.com/Tomkat3370/KateGordon-BlueJApps/tree/master/app05-stock)
+6. [App06: Zuul Game]()
+
