@@ -1,24 +1,9 @@
 ## Program Design
 ### UML: Case Diagram
-![UML: Use Case Diagram]()
-
-
-
-
-
-
-
+![UML: Use Case Diagram](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Case%20Diagram%20UML.jpg)
 
 ### UML: Class Diagram
-![UML: Class Diagram]()
-
-
-
-
-
-
-
-
+![UML: Class Diagram](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Class%20Diagram%20UML.jpg)
 
 ## Testing
 ### Black Box Testing
@@ -45,9 +30,31 @@
 | 16 | Search Product | name = "violin" | 4 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
-[Tests 1 to 7.txt]()
+[Tests 1 to 7.txt](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Tests%201%20to%207.txt)
 
-[Tests 8 to 17.txt]()
+[Tests 8 to 17.txt](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Tests%208%20to%2017.txt)
+
+[Tests debugging and corrections](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Tests%20Debugging%20and%20fixing%20errors)
 
 # Evaluation
-
+* No "create", "save" or "open" file options, which means the stock list 
+  must be restocked from 0 for all products and any additional products 
+  added must be readded each time the program is run.
+* There is alot of repetitive coding within this application, which is 
+  not ideal.
+* The UI doesnt allow for spelling mistakes, simply prints out an error 
+  message. a similarity match with "did you mean_____" and a yes and no 
+  answer function would solve this.
+* There is no check before adding or removing products, a return of what 
+  the user entered and a yes or no answer function to complete or cancel 
+  the selected choice.
+* The classes communicate well with each other.
+* The program runs smoothly, where there are no coding problems or blueJ 
+  bugs.
+* No automation for restock
+* Key elements missing from black box testing, including: restock, 
+  rename, find product by ID, and quit functions.
+* No generic cancel or return to menu options, should you enter the 
+  incorrect menu choice.
+* Semi-obselete Class (StockDemo), only used to house the initial 
+  stocklist, and search method.
