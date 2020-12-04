@@ -25,9 +25,12 @@
 | 11 | Deliver Product | id = 100,<br/> amount = 8 | quantity = 8 | quantity = 8 | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -4 | Error Message | Error Message | |
 | 13 | Sell Product | id = 100,<br/> amount = 2 | quantity = 6 | quantity = 6 | |   
-| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 10 | quantity = 0 | quantity = 0 | message to tell user<br/>not enough stock|   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error Message |  |   
-| 16 | Search Product | name = "violin" | 4 Product Listed |  | |
+| 14 | Sell Product<br/>(> stock) | id = 100,<br/> amount = 10 | quantity = 0 | quantity = 0 | message to tell user<br/>not enough stock|
+| 15a | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | Error Message | added amount to stock level<br/>coding error |    
+| 15b | Sell Product<br/>(-ve quantity) | id = 100,<br/> quantity = -2 | Error Message | Error Message | coding error corrected |   
+| 16a | Search Product | name = "violin" | 4 Product Listed | 4 products listed | not found error message printed<br/>for all products between<br/>relevant products |
+| 16b | Search Product | name = "violin" | 4 Product Listed | Exception Occurred | Debugging required, unsure of problem/correction |
+| 16c | Search Product | name = "violin" | 4 Product Listed | 4 Product Returned | Debugged and ID Constants added |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
 [Tests 1 to 7.txt](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Tests%201%20to%207.txt)
@@ -40,9 +43,9 @@
 * No "create", "save" or "open" file options, which means the stock list 
   must be restocked from 0 for all products and any additional products 
   added must be readded each time the program is run.
-* There is alot of repetitive coding within this application, which is 
+* There is a lot of repetitive coding within this application, which is 
   not ideal.
-* The UI doesnt allow for spelling mistakes, simply prints out an error 
+* The UI doesn't allow for spelling mistakes, simply prints out an error 
   message. a similarity match with "did you mean_____" and a yes and no 
   answer function would solve this.
 * There is no check before adding or removing products, a return of what 
@@ -52,9 +55,9 @@
 * The program runs smoothly, where there are no coding problems or blueJ 
   bugs.
 * No automation for restock
-* Key elements missing from black box testing, including: restock, 
+* Key elements missing from black-box testing, including restock, 
   rename, find product by ID, and quit functions.
 * No generic cancel or return to menu options, should you enter the 
   incorrect menu choice.
-* Semi-obselete Class (StockDemo), only used to house the initial 
+* Semi-obsolete Class (StockDemo), only used to house the initial 
   stocklist, and search method.
