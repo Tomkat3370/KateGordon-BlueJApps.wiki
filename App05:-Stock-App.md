@@ -31,7 +31,7 @@
 | 16a | Search Product | name = "violin" | 4 Product Listed | 4 products listed | not found error message printed<br/>for all products between<br/>relevant products |
 | 16b | Search Product | name = "violin" | 4 Product Listed | Exception Occurred | Debugging required, unsure of problem/correction |
 | 16c | Search Product | name = "violin" | 4 Product Listed | 4 Product Returned | Debugged and ID Constants added |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 17 | Low Stock | amount = 2 | 9 Products Listed | 9 Products Listed | all products had low stock|
 
 [Tests 1 to 7.txt](https://github.com/Tomkat3370/KateGordon-BlueJApps/blob/master/app05-stock/App05%20Tests%201%20to%207.txt)
 
